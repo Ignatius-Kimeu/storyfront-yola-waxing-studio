@@ -1,0 +1,19 @@
+# ship only the built site
+/*
+!/.gitignore
+!/index.html
+!/services.html
+!/films.html
+!/testimonials.html
+!/contact.html
+!/book.html
+!/404.html
+!/og-image.jpg
+!/favicon.ico
+!/sitemap.xml
+!/robots.txt
+!/images/
+!/videos/
+!/models/
+!/css/
+!/js/

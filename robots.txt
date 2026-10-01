@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ignatius-kimeu.github.io/storyfront-yola-waxing-studio/sitemap.xml

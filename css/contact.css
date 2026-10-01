@@ -1,0 +1,28 @@
+.studios { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.studio { border-radius: 26px; background: var(--card); overflow: hidden; display: grid; grid-template-rows: 300px auto; scroll-margin-top: 100px; }
+.map { position: relative; background: var(--bg3); }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(.35) contrast(1.05) brightness(.92); transition: filter .5s; }
+.studio:hover .map iframe { filter: none; }
+.studio-in { padding: 28px; display: grid; gap: 12px; align-content: start; justify-items: start; }
+.addr { font-size: 17px; }
+.lm { color: var(--muted); font-size: 15px; }
+.lm b { display: block; font: 400 12px/1.8 var(--cond); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 400; }
+.studio .btn-row { margin-top: 6px; }
+@media (max-width: 860px) { .studios { grid-template-columns: 1fr; } .studio { grid-template-rows: 240px auto; } }
+
+.info { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.hours, .talk { border-radius: 26px; background: var(--card); padding: 32px; display: grid; gap: 16px; align-content: start; }
+#hrs { width: 100%; border-collapse: collapse; }
+#hrs td { padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+#hrs td:last-child { text-align: right; color: var(--muted); }
+#hrs tr.today td { color: var(--rose-hi); }
+#hrs tr.today td:first-child::after { content: ' · today'; font: 400 11px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.talk .line { display: flex; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); transition: color .3s; }
+.talk .line:hover { color: var(--rose-hi); }
+.talk .line b { display: block; font-weight: 500; }
+.talk .line span:last-child { color: var(--muted); font-size: 15px; }
+.talk .line span:last-child b { color: var(--ink); }
+.ico { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line2); display: grid; place-items: center; color: var(--rose); flex: none; }
+.ico svg { width: 20px; height: 20px; }
+.rv { margin-top: 10px; display: grid; gap: 12px; justify-items: start; color: var(--muted); font-size: 15px; }
+@media (max-width: 860px) { .info { grid-template-columns: 1fr; } }
